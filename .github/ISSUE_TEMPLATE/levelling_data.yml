@@ -1,0 +1,19 @@
+name: Levelling data
+description: Share what the guide collected while you levelled (/olg share)
+title: "[Data] "
+labels: ["data-share"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! In the game, type `/olg share` (or Options > Feedback > Share now). The text opens already selected: press Ctrl+C, paste it below, submit, then click "I've posted it" in the game.
+
+        It holds no player names: only race, class, faction, levels, map positions, IDs and NPC names.
+  - type: textarea
+    id: data
+    attributes:
+      label: The shared data
+      description: Paste the text from /olg share here. It starts with OLG-DATA.
+      render: text
+    validations:
+      required: true

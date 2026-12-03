@@ -1,0 +1,25 @@
+name: Bug report
+description: Something in the guide is wrong or broken
+title: "[Bug] "
+labels: ["report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        In the game, right-click the step line or quest (or type `/olg bug`), pick what's wrong, and save. The report opens already selected: press Ctrl+C and paste it below.
+  - type: textarea
+    id: report
+    attributes:
+      label: The in-game report
+      description: Paste the text from "Report a problem" here.
+      render: text
+      placeholder: "Oathbound Level Guide bug report #1 (Wrong place) ..."
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else?
+      description: What you expected to happen, or a screenshot.
+    validations:
+      required: false
