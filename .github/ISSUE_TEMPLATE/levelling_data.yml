@@ -9,6 +9,8 @@ body:
         Thanks for helping! In the game, type `/olg share` (or Options > Feedback > Share now). The text opens already selected: press Ctrl+C, paste it below, submit, then click "I've posted it" in the game.
 
         It holds no player names: only race, class, faction, levels, map positions, IDs and NPC names.
+
+        No GitHub account needed: you can also paste it at [olg-share.oathboundui.workers.dev](https://olg-share.oathboundui.workers.dev/).
   - type: textarea
     id: data
     attributes:

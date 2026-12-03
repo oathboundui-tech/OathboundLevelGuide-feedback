@@ -7,6 +7,8 @@ body:
     attributes:
       value: |
         In the game, right-click the step line or quest (or type `/olg bug`), pick what's wrong, and save. The report opens already selected: press Ctrl+C and paste it below.
+
+        No GitHub account needed: you can also paste it at [olg-share.oathboundui.workers.dev](https://olg-share.oathboundui.workers.dev/).
   - type: textarea
     id: report
     attributes:
